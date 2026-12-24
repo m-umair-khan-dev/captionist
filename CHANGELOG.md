@@ -5,6 +5,13 @@ All notable changes to Captionist are listed here. The format follows
 [Semantic Versioning](https://semver.org/). From 0.1.0 on, entries are
 generated from commit messages by release-please (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
+## [1.0.2](https://github.com/m-umair-khan-dev/captionist/compare/v1.0.1...v1.0.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* update serde_json to 1.0.157 for RUSTSEC-2026-0650 ([#31](https://github.com/m-umair-khan-dev/captionist/issues/31)) ([841ba28](https://github.com/m-umair-khan-dev/captionist/commit/841ba28bedc50fa380e9d7fbb4bfd0b8dc763fd1))
+
 ## [1.0.1](https://github.com/m-umair-khan-dev/captionist/compare/v1.0.0...v1.0.1) (2026-11-23)
 
 
